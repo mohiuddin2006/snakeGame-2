@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">🐍 SNAKE GAME</h1>
+
+        <div class="player-box">
+            <label for="playerName">Player Name</label>
+            <input type="text" id="playerName" placeholder="Enter your name">
+        </div>
+
+        <button onclick="startGame()">PLAY GAME</button>
+    </div>
+
+   <div class="scoreBox">
+    Score: <span id="scoreText">0</span>
+</div>
+
+<div class="highScoreBox">
+    High Score: <span id="highScoreText">0</span>
+</div>
+
+    <script>
+        function startGame() {
+            const playerName = document.getElementById("playerName").value;
+            if (playerName.trim() === "") {
+                alert("Please enter your name!");
+                return;
+            }
+
+            localStorage.setItem("playerName", playerName);
+
+            window.location.href = "game.html";
+        }
+    </script>
+
+</body>
+</html>

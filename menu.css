@@ -1,0 +1,75 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    text-align:center;
+}
+
+.title{
+    font-size:60px;
+    margin-bottom:50px;
+    color:lightgreen;
+}
+
+.player-box{
+    margin-bottom:30px;
+}
+
+label{
+    display:block;
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+input{
+    width:250px;
+    padding:10px;
+    font-size:18px;
+    border-radius:10px;
+    border:none;
+}
+
+button{
+    padding:12px 35px;
+    font-size:22px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:lightgreen;
+    font-weight:bold;
+}
+.scoreBox,
+.highScoreBox{
+    position: fixed;
+    right: 20px;
+    padding: 12px 20px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.1);
+    border: 2px solid lightgreen;
+    color: white;
+    backdrop-filter: blur(5px);
+}
+
+.scoreBox{
+    top: 20px;
+}
+
+.highScoreBox{
+    top: 80px;
+}
+
+#scoreText,
+#highScoreText{
+    color: lightgreen;
+    font-size: 26px;
+}

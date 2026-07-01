@@ -1,0 +1,27 @@
+#gameCantainer{
+    text-align: center;
+}
+#gameBoard{
+    border: 2px solid;
+}
+#scoreText{
+    font-family: "Permanent Marker",cursive;
+    font-size: 50px;
+}
+#resetBtn{
+    font-family: "Permanent Marker",cursive;
+    font-size: 20px;
+    width: 70px;
+    height: 35px;
+    border: 3px solid;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#highScoreText{
+    font-family: "Permanent Marker", cursive;
+    font-size: 30px;
+}
+body{
+    background: linear-gradient(45deg , rgb(3, 46, 19) , rgb(28, 132, 65) ,rgb(107, 156, 127) );
+
+}
